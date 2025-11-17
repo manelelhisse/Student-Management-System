@@ -1,0 +1,90 @@
+/* style.css */
+body {
+  font-family: Arial, sans-serif;
+  background: #e0f7fa; /* light cyan background */
+  padding: 20px;
+}
+
+.container {
+  max-width: 700px;
+  margin: auto;
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+}
+
+h1 {
+  text-align: center;
+  color: #00796b; /* teal heading */
+}
+
+form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+form input {
+  padding: 10px;
+  flex: 1 1 200px;
+  border: 1px solid #00796b; /* teal border */
+  border-radius: 5px;
+}
+
+form button {
+  padding: 10px 20px;
+  background-color: #00796b; /* teal button */
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+form button:hover {
+  background-color: #004d40; /* darker teal on hover */
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  border: 1px solid #b2dfdb; /* light teal border */
+  padding: 10px;
+  text-align: center;
+}
+
+th {
+  background: #004d40; /* dark teal header */
+  color: white;
+}
+
+button.edit, button.delete {
+  padding: 5px 10px;
+  margin: 2px;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+button.edit {
+  background: #00796b; /* teal */
+  color: white;
+  border: none;
+}
+
+button.edit:hover {
+  background: #004d40; /* darker teal */
+}
+
+button.delete {
+  background: #d32f2f; /* red */
+  color: white;
+  border: none;
+}
+
+button.delete:hover {
+  background: #9a0007; /* darker red */
+}
